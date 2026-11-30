@@ -16,8 +16,8 @@ jobs:
         run: echo "Hello, worlds!"
 
 
-    job2:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Print message job2
-          run: echo "Hello, worlds! job2"
+  job2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message job2
+        run: echo "Hello, worlds! job2"
