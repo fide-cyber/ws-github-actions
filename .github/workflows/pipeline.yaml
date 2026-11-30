@@ -3,21 +3,21 @@ on:
     branches:
       - main
         
-  jobs: 
-    demo:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Checkout code        
+jobs: 
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code        
           uses: actions/checkout@v5
 
-        - run: ls -la
+      - run: ls -la
 
-        - name: Print message job1
+      - name: Print message job1
           run: echo "Hello, worlds!"
 
 
-      job2:
-        runs-on: ubuntu-latest
-        steps:
-          - name: Print message job2
-            run: echo "Hello, worlds! job2"
+    job2:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Print message job2
+          run: echo "Hello, worlds! job2"
